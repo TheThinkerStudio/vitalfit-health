@@ -56,6 +56,14 @@ body .bottom-nav{background:#0b1612f7;border-color:var(--edge)}
  .v6-bodycard>.v6-card-h{grid-column:1/-1}.v6-bodycard>.v81-body{grid-column:1;grid-row:2/span 5}.v6-bodycard>:not(.v81-body,.v6-card-h){grid-column:2;min-width:0;align-self:start}
  .v81-stage{height:600px}.v81-lab{width:92px}.v81-lab.L{left:14px}.v81-lab.R{right:14px}.v6-prof-body .v81-body{max-width:520px;margin-inline:auto}}
 
+.v81-rest{display:flex;flex-direction:column;gap:8px}.v81-more{display:none}
+/* Điện thoại: chạm vào số đo chỉ hiện một dòng gọn ngay dưới mô hình, phần còn lại nằm trong nút Chi tiết. */
+@media(max-width:999px){.v6-bodycard:has(.v81-body){display:flex;flex-direction:column}.v6-bodycard>.v81-body{display:contents}
+ .v6-bodycard .v81-stage{flex:none;height:clamp(340px,min(122vw,100svh - 206px - env(safe-area-inset-bottom)),540px);margin-top:6px}
+ .v6-bodycard:has(.v81-body)>:is(.v6-legend,.v6-fold){order:3}.v6-bodycard .v81-ctrl{order:1}.v6-bodycard .v81-src{order:2}
+ .v6-bodycard .v6-detail{margin-top:8px;padding:6px 8px 8px 12px;gap:4px}.v6-detail:not(.more) .v81-rest{display:none}
+ .v6-detail .v81-more{display:inline-flex;align-items:center;gap:4px;min-height:40px;padding:0 10px;border:0;border-radius:10px;background:none;color:var(--mint);font-size:13px;font-weight:700}.v6-detail.more .v81-more .icon{transform:rotate(180deg)}
+ .v6-detail .v51-icon{width:40px;height:40px}.v6-detail .v6-trio div{padding:5px 8px}.v6-detail-h b,.v6-detail-h span{white-space:nowrap}.v6-detail-h span{min-width:0;overflow:hidden;text-overflow:ellipsis}.v6-detail .v6-trio b{font-size:15px}.v6-detail>.muted{margin:0 0 4px}.v81-rest{padding:4px 4px 4px 0}}
 .v81-hint{margin:10px 0 0}.v6-bodycard .v6-fold{margin-top:14px;background:#0d1712}
 
 /* Ảnh món ăn */
